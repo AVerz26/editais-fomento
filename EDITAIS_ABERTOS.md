@@ -1,6 +1,6 @@
 # Editais de fomento com bolsas abertos
 
-Atualizado em **15/12/2026 05:24 (Brasília)** · 0 edital(is) com bolsa e prazo em aberto · Nacional / geral: 0 · Mato Grosso: 0 · Outros estados: 0
+Atualizado em **16/12/2026 02:12 (Brasília)** · 0 edital(is) com bolsa e prazo em aberto · Nacional / geral: 0 · Mato Grosso: 0 · Outros estados: 0
 
 ## Nacional / geral (0)
 
